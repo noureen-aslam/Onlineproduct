@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <color name="primary">#7F00FF</color> <!-- Vibrant purple -->
+        <color name="secondary">#E100FF</color> <!-- Neon pink -->
+        <color name="accent">#00FFC6</color> <!-- Mint -->
+        <color name="background_start">#FEE140</color> <!-- Soft yellow -->
+        <color name="background_end">#FA709A</color> <!-- Pink gradient -->
+        <color name="text_primary">#FFFFFF</color>
+        <color name="text_secondary">#444444</color>
+
+        <color name="neon_purple">#9D50FF</color>
+        <color name="neon_blue">#00D4FF</color>
+        <color name="neon_pink">#FF00CC</color>
+        <color name="neon_green">#00FFB2</color>
+
+
+
+</resources>

@@ -1,0 +1,32 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/title"
+        android:text="🌐 Online Product Store"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:shadowColor="@color/black"
+        android:shadowDx="3"
+        android:shadowDy="3"
+        android:shadowRadius="8"
+        android:layout_centerInParent="true"  android:layout_height="wrap_content" android:layout_width="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnStart"
+        android:text="Start Ordering !"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:backgroundTint="@color/neon_pink"
+        android:elevation="16dp"
+        android:translationZ="10dp"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp" />
+</RelativeLayout>
